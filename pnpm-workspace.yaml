@@ -3,6 +3,7 @@ packages:
   - ui
   - packages/*
   - extensions/*
+  - lambda-agent
 
 onlyBuiltDependencies:
   - "@whiskeysockets/baileys"

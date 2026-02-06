@@ -67,9 +67,17 @@ apps/ios/*.mobileprovision
 IDENTITY.md
 USER.md
 .tgz
+automation-admin.csv
+awscreds
+kimi.csv
 
 # local tooling
 .serena/
+
+# Lambda/CDK local build artifacts
+lambda-agent/.tmp-build/
+lambda-agent/infra/cdk.out/
+lambda-agent/prepack-skills/
 
 # Agent credentials and memory (NEVER COMMIT)
 memory/

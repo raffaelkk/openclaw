@@ -1,0 +1,21 @@
+{
+  "name": "openclaw-lambda-agent",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "build": "node ./build.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.888.0",
+    "@aws-sdk/client-lambda": "^3.888.0",
+    "@aws-sdk/client-ssm": "^3.888.0",
+    "@aws-sdk/lib-dynamodb": "^3.888.0",
+    "@mariozechner/pi-agent-core": "0.51.6",
+    "@mariozechner/pi-ai": "0.51.6",
+    "aws-lambda-ric": "^3.0.0",
+    "cross-fetch": "4.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0"
+  }
+}

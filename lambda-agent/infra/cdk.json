@@ -1,0 +1,16 @@
+{
+  "app": "npx tsx bin/slcalw-infra.ts",
+  "context": {
+    "stackName": "slcalw-agent-stack",
+    "functionName": "slcalw-agent",
+    "memoryTableName": "slcalw-agent-memory",
+    "heartbeatMinutes": 10,
+    "memorySizeMb": 1024,
+    "ephemeralStorageMb": 2048,
+    "timeoutSeconds": 300,
+    "kimiApiKeySsmParam": "/experiments/openclaw/kimi_api_key",
+    "telegramBotTokenSsmParam": "/experiments/openclaw/telegram_bot_token",
+    "telegramUserIds": "",
+    "heartbeatChatId": ""
+  }
+}

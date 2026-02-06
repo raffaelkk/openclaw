@@ -1,0 +1,23 @@
+{
+  "name": "slcalw-lambda-infra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "deploy": "cdk deploy --require-approval never",
+    "destroy": "cdk destroy --force",
+    "synth": "cdk synth"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.180.0",
+    "constructs": "10.4.2",
+    "source-map-support": "0.5.21"
+  },
+  "devDependencies": {
+    "@types/node": "22.13.8",
+    "aws-cdk": "2.1015.0",
+    "tsx": "4.19.2",
+    "typescript": "5.7.3"
+  }
+}
